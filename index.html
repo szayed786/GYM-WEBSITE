@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+<h1 class="logo">FITNESS GYM</h1>
+<ul class="nav-links">
+    <li class="active"><a href="#"></a>Home</li>
+    <li><a href="#"></a>About Us</li>
+    <li><a href="#"></a>Fee structure</li>
+    <li><a href="#"></a>Contact Us</li>
+    
+</ul>
+<img src="menu.png" alt="" class="menu-btn">
+
+</nav>
+    <header>
+        <div class="header-content">
+            <h2>Explore the Gym</h2>
+            <div class="line"></div>
+             <h1>Join the Gym</h1>
+             <a href="#"class="ctn"> Learn More</a>
+        </div>
+    </header>
+    <section class="section">
+        <div class="title">
+            <h1>TRY US FOR FREE </h1>
+         <div class="line"></div> 
+         </div>
+             <div class="row">
+                <div class="col">
+                    <img src="img3.jpeg" alt="">
+                    <h4>MEMBERSHIP</h4>
+                    <a href="#"class="ctn">Learn More</a>
+                </div>
+                  <div class="col">
+                    <img src="img4.jpeg" alt="">
+                    <h4>OUR SERVICES</h4>
+                    <a href="#"class="ctn">Learn More</a>
+                </div>
+             
+    </section>
+    <section class="mygym">
+        <div class="row">
+            <div class="col content-col">
+                <h1>OUR GYM </h1>
+                <div class="line"></div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas deleniti ipsum cupiditate ipsa eveniet expedita eum quidem, harum praesentium saepe ad in quod laboriosam aperiam hic quaerat possimus? Repellendus, possimus.</p>
+                  <a href="#"class="ctn">Learn More</a>
+         </div>
+         <div class="col image-col">
+            <div class="image-gallery">
+                <img src="img6.jpeg" alt="">
+                <img src="img7.jpeg" alt="">
+                <img src="img8.jpeg" alt="">
+                <img src="img9.jpeg" alt="">
+            </div>
+         </div>
+        </div>
+    </section>
+    <section class="footer">
+        <p> D11 5th Avenue , NY 11054 , New York , USA ! Phone  : 900-453-098 ! Email - fitness@34@gmail.com</p>
+        <p>© 2026 Fitness Gym. All Rights Reserved.</p>
+    </section>
+    <script>
+        const menuBtn = document.querySelector('.menu-btn')
+        const navlinks = document.querySelector('.nav-links')
+        menuBtn.addEventListener('click',()=>{
+        navlinks.classList.toggle('mobile-menu')
+
+        })
+    </script>
+</body>
+</html>
