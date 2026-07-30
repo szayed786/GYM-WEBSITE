@@ -3,77 +3,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gym Website</title>
+    <title>FIT ZONE</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
 <body>
-<nav class="navbar">
-<h1 class="logo">GYM WEBSITE</h1>
-<ul class="nav-links">
-    <li class="active"><a href="#"></a>Home</li>
-    <li><a href="#"></a>About Us</li>
-    <li><a href="#"></a>Fee structure</li>
-    <li><a href="#"></a>Contact Us</li>
-    
-</ul>
-<img src="menu.png" alt="" class="menu-btn">
-
-</nav>
     <header>
-        <div class="header-content">
-            <h2>Explore the Gym</h2>
-            <div class="line"></div>
-             <h1>Join the Gym</h1>
-             <a href="#"class="ctn"> Learn More</a>
+        <div class="logo">
+     <h2>FIT ZONE</h2>
         </div>
+            <nav class="navbar">
+                    <a href="#HOME">HOME</a>
+                    <a href="#ABOUT">ABOUT</a>
+                     <a href="#SERVICES">SERVICES</a>
+                     <a href="#GALLERY">GALLERY</a>
+                     <a href="#PRICING">PRICING</a>
+                    <a href="#CONTACT">CONTACT</a> 
+                     </nav>
     </header>
-    <section class="section">
-        <div class="title">
-            <h1>TRY US FOR FREE </h1>
-         <div class="line"></div> 
-         </div>
-             <div class="row">
-                <div class="col">
-                    <img src="img3.jpeg" alt="">
-                    <h4>MEMBERSHIP</h4>
-                    <a href="#"class="ctn">Learn More</a>
-                </div>
-                  <div class="col">
-                    <img src="img4.jpeg" alt="">
-                    <h4>OUR SERVICES</h4>
-                    <a href="#"class="ctn">Learn More</a>
-                </div>
-             
+    <section class="hero" id="HOME">
+        <div class="hero-content">
+             <h2>BUILD YOUR DREAM BODY</h2>
+            <p>The Best GYM in the City 
+                We Provide the best GYM service
+            </p>
+               <a href="#" class="btn">Join Us</a>
+             </div>
+        
     </section>
-    <section class="mygym">
-        <div class="row">
-            <div class="col content-col">
-                <h1>OUR GYM </h1>
-                <div class="line"></div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas deleniti ipsum cupiditate ipsa eveniet expedita eum quidem, harum praesentium saepe ad in quod laboriosam aperiam hic quaerat possimus? Repellendus, possimus.</p>
-                  <a href="#"class="ctn">Learn More</a>
-         </div>
-         <div class="col image-col">
-            <div class="image-gallery">
-                <img src="img6.jpeg" alt="">
-                <img src="img7.jpeg" alt="">
-                <img src="img8.jpeg" alt="">
-                <img src="img9.jpeg" alt="">
-            </div>
-         </div>
+    <section class="about" id="ABOUT">
+ <div class="about-image">
+            <img src="images/about.jpeg" alt="Abot Image">
         </div>
+        <div class="about-content">
+         <h2>About Us</h2>
+         <p> The Best GYM in the City 
+                We Provide the best GYM service</p>
+                 <a href="#" class="btn">Read More</a>
+        </div>
+       
+       
     </section>
-    <section class="footer">
-        <p> D11 5th Avenue , NY 11054 , New York , USA ! Phone  : 900-453-098 ! Email - fitness@34@gmail.com</p>
-        <p>© 2026 Fitness Gym. All Rights Reserved.</p>
-    </section>
-    <script>
-        const menuBtn = document.querySelector('.menu-btn')
-        const navlinks = document.querySelector('.nav-links')
-        menuBtn.addEventListener('click',()=>{
-        navlinks.classList.toggle('mobile-menu')
+    <section class="services" id="SERVICES">
+        <h2 class="title">Our Services</h2>
+        <div class="service-container">
+           <div class="card">
+            <i class="fa-solid fa-dumbell"></i>
+    <h3>PERSONAL TRAINING</h3>
+    <p>One-on-one expert coaching.</p>
+</div>
 
-        })
-    </script>
+<div class="card">
+     <i class="fa-solid fa-dumbell"></i>
+    <h3>STRENGTH TRAINING</h3>
+    <p>Build muscle and strength.</p>
+</div>
+
+<div class="card">
+     <i class="fa-solid fa-dumbell"></i>
+    <h3>CARDIO FITNESS</h3>
+    <p>Boost stamina and endurance.</p>
+</div>
+
+<div class="card">
+     <i class="fa-solid fa-dumbell"></i>
+    <h3>FAT LOSS</h3>
+    <p>Burn calories effectively.</p>
+</div>
+
+<div class="card">
+     <i class="fa-solid fa-dumbell"></i>
+    <h3>NUTRITION PLAN</h3>
+    <p>Healthy diet for results.</p>
+</div>
+
+<div class="card">
+     <i class="fa-solid fa-dumbell"></i>
+    <h3>GROUP CLASSES</h3>
+    <p>Train together, stay motivated.</p>
+</div>
+        </div>
+        </section>
+        <section class="gallery" id="GALLERY">
+            <h2 class="title">Our Gallery</h2>
+            <div class="gallery-container">
+                <img src="images/img2.jpg" alt="">
+                <img src="images/img3.jpeg" alt="">
+                <img src="images/img7.jpeg" alt="">
+                <img src="images/img8.jpeg" alt="">
+                <img src="images/img9.jpeg" alt="">
+                <img src="images/img10.jpeg" alt="">
+            </div>
+        
+    </section>
+   <section class="pricing" id="PRICING">
+
+    <h2 class="title">Membership Plan</h2>
+
+    <div class="pricing-container">
+
+        <div class="price-card">
+            <h3>Basic</h3>
+            <h1>₹999<span>/Month</span></h1>
+
+            <ul>
+                <li>✔ Gym Access</li>
+                <li>✔ Locker Facility</li>
+                <li>✔ Free WiFi</li>
+                <li>✖ Personal Trainer</li>
+            </ul>
+
+            <a href="#" class="btn">Join Now</a>
+        </div>
+
+        <div class="price-card active">
+            <h3>Standard</h3>
+            <h1>₹1999<span>/Month</span></h1>
+
+            <ul>
+                <li>✔ Gym Access</li>
+                <li>✔ Personal Trainer</li>
+                <li>✔ Diet Plan</li>
+                <li>✔ Locker Facility</li>
+            </ul>
+
+            <a href="#" class="btn">Join Now</a>
+        </div>
+
+        <div class="price-card">
+            <h3>Premium</h3>
+            <h1>₹2999<span>/Month</span></h1>
+
+            <ul>
+                <li>✔ Unlimited Access</li>
+                <li>✔ Personal Trainer</li>
+                <li>✔ Diet Plan</li>
+                <li>✔ Steam Bath</li>
+            </ul>
+
+            <a href="#" class="btn">Join Now</a>
+        </div>
+
+    </div>
+
+</section>
+    <section class="contact" id="CONTACT">
+        <h2 class="title">Contact Us</h2> 
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p><i class="fa-solid fa-location-dot"> Durgapur,West Bengal</i></p>
+                <p><i class="fa-solid fa-phone"> +91 95463435453</i></p>
+                <p><i class="fa-solid fa-envelope"> fitzone@gmail.com</i></p>
+                <p><i class="fa-solid fa-clock"> Mon - Sat : 6 AM - 10 PM</i></p>
+                </div>
+        </div>
+     <form class="contact-form">
+        <input type="text" placeholder="Enter your Name">
+        <input type="emsil" placeholder="Enter your Email">
+        <input type="tel" placeholder="Enter your Number">
+        <input type="text" placeholder="subject">
+        <textarea rows="6" placeholder="Your Message"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+     </form>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>FITZONE GYM</h2>
+                <p>
+                Build your dream body with expert trainers,
+                modern equipment and the best fitness programs.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <a href="#HOME">Home</a>
+            <a href="#ABOUT">About</a>
+            <a href="#SERVICES">Services</a>
+            <a href="#GALLERY">Gallery</a>
+            <a href="#PRICING">Pricing</a>
+            <a href="#CONTACT">Contact</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+
+            <p><i class="fa-solid fa-location-dot"></i> Durgapur, West Bengal</p>
+            <p><i class="fa-solid fa-phone"></i> +91 9546345453</p>
+            <p><i class="fa-solid fa-envelope"></i> fitzone@gmail.com</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 FitZone Gym | All Rights Reserved.</p>
+    </div>
+    </footer>
 </body>
 </html>
