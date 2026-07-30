@@ -52,8 +52,8 @@ nav{
 .hero{
     width:100%;
     height: 100vh;
-    background: url(images/logo.jpeg);
-    background-size: cover;
+    background: url(images/logo.jpeg)center/cover no-repeat;
+   min-height: 100vh;
     background-position: center;
     background-repeat: no-repeat;
     display: flex;
@@ -64,12 +64,13 @@ nav{
 
 }
 .hero-content{
+    max-width: 500px;
     position: relative;
     z-index: 1;
 
 }
 .hero h2{
-    font-size: 60px;
+    font-size: 50px;
     color: white;
     margin-bottom: 20px;
 }
@@ -396,7 +397,156 @@ nav{
     padding-top:20px;
     color:white;
 }
+/* ===========================
+   Responsive Design
+=========================== */
 
+/* Tablet */
+@media (max-width: 992px){
+
+header{
+    padding:15px 5%;
+    flex-direction:column;
+}
+
+.navbar{
+    margin-top:15px;
+}
+
+.hero,
+.about,
+.contact{
+    flex-direction:column;
+    text-align:center;
+    padding:100px 5%;
+}
+
+.hero-content,
+.about-content,
+.contact-form,
+.contact-info{
+    width:100%;
+}
+
+.about-image img{
+    width:90%;
+    margin-bottom:20px;
+}
+
+.service-container,
+.pricing-container,
+.gallery-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.contact-form{
+    margin-top:30px;
+}
+
+}
+
+/* Mobile */
+@media (max-width:768px){
+header{
+    flex-direction: column;
+    padding: 15px;
+}
+.logo h2{
+    font-size:28px;
+}
+
+.navbar{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+}
+
+.navbar a{
+    margin:8px;
+    font-size:15px;
+}
+.hero{
+    background-position: center;
+}
+.hero h2{
+    font-size:32px;
+}
+
+.hero p{
+    font-size:16px;
+}
+.about{
+    flex-direction: column;
+    padding: 50px 20px;
+}
+.about-image img{
+    width: 100%;
+    max-width: 350px;
+}
+.about-content{
+    text-align: center;
+    margin-top: 30px;
+}
+.about h2,
+.title{
+    font-size:35px;
+}
+
+.service-container,
+.pricing-container,
+.gallery-container{
+    grid-template-columns:1fr;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card,
+.price-card{
+    width:100%;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+}
+
+}
+
+/* Small Mobile */
+@media (max-width:480px){
+
+.hero h2{
+    font-size:28px;
+}
+
+.hero p{
+    font-size:14px;
+}
+
+.btn{
+    padding:10px 20px;
+    font-size:14px;
+}
+
+.logo h2{
+    font-size:22px;
+}
+
+.navbar a{
+    font-size:14px;
+}
+
+}
 
             
         
